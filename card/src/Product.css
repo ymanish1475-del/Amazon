@@ -1,0 +1,31 @@
+
+
+#ProductTab {
+    display: flex; /* Changed from 'inline' to support flex properties */
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+} 
+.Product {
+    /* --- Sizing & Spacing --- */
+    width: 80%;               /* Adjusts to screen size */
+    max-width: 800px;         /* Prevents it from stretching too far on large monitors */
+    padding: 20px;            /* Creates space between the text and the border */
+    margin: 0 auto 20px auto; /* Centers the box on the page and adds gap below it */
+
+    /* --- Visual Appearance --- */
+    border: 1px solid black;  /* Thin solid black border */
+    border-radius: 12px;      /* Creates the rounded corners */
+    background-color: white;  /* Ensures the box has a solid background */
+
+    /* --- Content Alignment --- */
+    /* display: flex; */
+    flex-direction: column;   /* Stacks the title, description, and prices vertically */
+    align-items: center;      /* Centers the text horizontally */
+    justify-content: center;  /* Centers the text vertically inside the box */
+    text-align: center;       /* Ensures multi-line text is centered */
+    margin-right: 10px;
+}
+
+/* dispaly : fleax
+fleWrap :wrap */
